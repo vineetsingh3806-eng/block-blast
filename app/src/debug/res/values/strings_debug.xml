@@ -1,0 +1,27 @@
+<resources>
+    <string name="debug_section_title">Debug Preview</string>
+    <string name="debug_preview_hint">Visual only — does not affect saved score or unlocks</string>
+    <string name="debug_preview_stage_label">Preview stage</string>
+    <string name="debug_stage_button_format">%1$d</string>
+    <string name="debug_fake_score_label">Fake score: %1$d / 9000 (preview only)</string>
+    <string name="debug_sub_25">-25</string>
+    <string name="debug_add_25">+25</string>
+    <string name="debug_add_100">+100</string>
+    <string name="debug_add_500">+500</string>
+    <string name="debug_add_1000">+1000</string>
+    <string name="debug_reset_preview">Reset preview</string>
+    <string name="debug_trigger_new_best">Trigger New Best trophy</string>
+    <string name="debug_trigger_near_best">Trigger Near Your Best banner</string>
+    <string name="debug_trigger_combo_8">Trigger Combo 8</string>
+    <string name="debug_dev_tools_title">Dev tools</string>
+    <string name="debug_dev_tools_hint">Debug build only — changes local test state immediately</string>
+    <string name="debug_personal_best_label">Personal best</string>
+    <string name="debug_personal_best_placeholder">e.g. 2000</string>
+    <string name="debug_set_best_button">Set</string>
+    <string name="debug_set_score_near_best">Set score near best (95%)</string>
+    <string name="debug_reset_day_streak">Reset day streak (%1$d)</string>
+    <string name="debug_pressure_mode_label">Near-record pressure mode</string>
+    <string name="debug_pressure_mode_off">OFF</string>
+    <string name="debug_pressure_mode_soft">SOFT</string>
+    <string name="debug_pressure_mode_original">ORIGINAL</string>
+</resources>

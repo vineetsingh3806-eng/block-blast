@@ -1,0 +1,6 @@
+{
+  "name": "Block Puzzle",
+  "description": "Offline single-player 8x8 block puzzle game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

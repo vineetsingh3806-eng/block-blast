@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep calm navy vertical gradient matching the game background -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="0"
+                android:endX="54"
+                android:endY="108">
+                <item android:offset="0" android:color="#FF24398A" />
+                <item android:offset="0.52" android:color="#FF152254" />
+                <item android:offset="1" android:color="#FF0D1538" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft radial backlight halo behind the glossy blocks -->
+    <path android:pathData="M54,54m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="46"
+                android:gradientRadius="44">
+                <item android:offset="0" android:color="#554B86FF" />
+                <item android:offset="0.65" android:color="#1A4B86FF" />
+                <item android:offset="1" android:color="#004B86FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle top glossy rim highlight across top edge -->
+    <path
+        android:fillColor="#1EFFFFFF"
+        android:pathData="M0,0h108v30Q54,48 0,30z" />
+</vector>
